@@ -60,7 +60,7 @@ VECTOR_STORE_PATH = "vector_store"
 
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
-GEMINI_MODEL = "gemini-flash-latest"
+GEMINI_MODEL = "gemini-3.8-flash"
 
 @st.cache_resource
 def initialize_gemini():
